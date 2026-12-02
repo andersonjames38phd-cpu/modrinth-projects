@@ -1,0 +1,100 @@
+[
+  {
+    "slug": "sodium",
+    "title": "Sodium",
+    "projectType": "mod",
+    "description": "A high-performance rendering engine replacement for Minecraft, which greatly improves frame rates and reduces micro-stutter.",
+    "downloads": 259174712,
+    "followers": 43262,
+    "categories": [
+      "optimization"
+    ],
+    "loaders": [
+      "fabric",
+      "neoforge",
+      "quilt"
+    ],
+    "latestGameVersion": "26.3",
+    "gameVersionCount": 37,
+    "clientSide": "required",
+    "serverSide": "unsupported",
+    "license": "LicenseRef-Polyform-Shield-1.0.0",
+    "author": "jellysquid3",
+    "organization": "CaffeineMC",
+    "created": "2021-01-03",
+    "updated": "2026-11-28",
+    "sourceCode": "https://github.com/CaffeineMC/sodium",
+    "issues": "https://github.com/CaffeineMC/sodium/issues",
+    "wiki": "https://github.com/CaffeineMC/sodium/wiki",
+    "discord": "https://caffeinemc.net/discord",
+    "url": "https://modrinth.com/mod/sodium",
+    "projectId": "AANobbMI",
+    "source": "search sodium"
+  },
+  {
+    "slug": "sodium-extra",
+    "title": "Sodium Extra",
+    "projectType": "mod",
+    "description": "A Sodium addon that adds features that shouldn't be in Sodium.",
+    "downloads": 109971399,
+    "followers": 14031,
+    "categories": [
+      "cursed",
+      "optimization",
+      "utility"
+    ],
+    "loaders": [
+      "fabric",
+      "neoforge",
+      "quilt"
+    ],
+    "latestGameVersion": "26.3",
+    "gameVersionCount": 38,
+    "clientSide": "required",
+    "serverSide": "unsupported",
+    "license": "LGPL-3.0-only",
+    "author": "FlashyReese",
+    "organization": null,
+    "created": "2021-02-17",
+    "updated": "2026-11-29",
+    "sourceCode": "https://github.com/FlashyReese/sodium-extra-fabric",
+    "issues": "https://github.com/FlashyReese/sodium-extra-fabric/issues",
+    "wiki": "https://github.com/FlashyReese/sodium-extra-fabric/wiki",
+    "discord": "https://flashyreese.me/discord",
+    "url": "https://modrinth.com/mod/sodium-extra",
+    "projectId": "PtjYWJkn",
+    "source": "search sodium"
+  },
+  {
+    "slug": "reeses-sodium-options",
+    "title": "Reese's Sodium Options",
+    "projectType": "mod",
+    "description": "Alternative Options Menu for Sodium",
+    "downloads": 90736503,
+    "followers": 9103,
+    "categories": [
+      "utility"
+    ],
+    "loaders": [
+      "fabric",
+      "neoforge",
+      "quilt"
+    ],
+    "latestGameVersion": "26.3",
+    "gameVersionCount": 35,
+    "clientSide": "required",
+    "serverSide": "unsupported",
+    "license": "MIT",
+    "author": "FlashyReese",
+    "organization": null,
+    "created": "2021-08-21",
+    "updated": "2026-11-30",
+    "sourceCode": "https://github.com/FlashyReese/reeses-sodium-options",
+    "issues": "https://github.com/FlashyReese/reeses-sodium-options/issues",
+    "wiki": null,
+    "discord": "https://flashyreese.me/discord",
+    "url": "https://modrinth.com/mod/reeses-sodium-options",
+    "projectId": "Bh37bMuy",
+    "source": "search sodium"
+  }
+]
